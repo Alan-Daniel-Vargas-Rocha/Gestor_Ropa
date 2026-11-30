@@ -29,7 +29,7 @@ def consultar_inventario_con_ia(pregunta_usuario):
         completion = client.chat.completions.create(
             model="openai/gpt-oss-20b",
             messages=[
-                # 👇 SOLO UN BLOQUE DE SISTEMA, EL CORRECTO 👇
+
                 {
                     "role": "system", 
                     "content": f"""Eres un asistente de inventario amigable.

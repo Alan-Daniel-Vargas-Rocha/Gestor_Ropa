@@ -1,8 +1,11 @@
+import os
 import requests
+from dotenv import load_dotenv
 
 # Pega aquí tus datos reales
-TELEGRAM_TOKEN = "8649840666:AAFO7KrbPY4Fwz3uytT-5Z_EO-lit1zv-Xs"
-TELEGRAM_CHAT_ID = "7850216368"
+load_dotenv()
+TELEGRAM_TOKEN = os.getenv("TELEGRAM_TOKEN")
+TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID")
 
 def enviar_alerta_inventario():
     mensaje = "🚨 ¡Ya se llenó tu inventario! Has alcanzado los 10 productos."
